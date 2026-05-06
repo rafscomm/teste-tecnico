@@ -11,7 +11,7 @@ public sealed class Orcamento : BaseEntity
 
 
     public Orcamento(int veiculoId, int clienteId, List<Item> itens)
-    {
+    {   //Validacao de dominio, sets privados, para que sempre seja validado ao criar
         ValidateDomain(veiculoId, clienteId, itens);
     }
     

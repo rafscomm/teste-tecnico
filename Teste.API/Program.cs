@@ -14,6 +14,7 @@ builder.Services.AddSwaggerGen(c =>
 });
 
 builder.Services.AddControllers();
+//Injeção de dependencias
 builder.Services.AddScoped<IOrcamentoService, OrcamentoService>();
 
 var app = builder.Build();

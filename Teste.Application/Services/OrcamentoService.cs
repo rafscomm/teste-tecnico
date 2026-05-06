@@ -8,6 +8,8 @@ public class OrcamentoService : IOrcamentoService
 {
     public async Task<OrcamentoDto> Add(OrcamentoDto orcamentoDto)
     {   
+        
+        //Simulação de processo assincrono
         await Task.Delay(100);
         var itensModel = orcamentoDto.Itens.Select(x => x.ToModel()).ToList();
         

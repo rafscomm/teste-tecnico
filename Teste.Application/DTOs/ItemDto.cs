@@ -4,7 +4,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 using Teste.Domain.Entity;
 
 namespace Teste.Application.DTOs;
-
+// DTO de Item
 public class ItemDto
 {   
     [Required(ErrorMessage = "Informe a descição.")]

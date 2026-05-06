@@ -2,7 +2,7 @@ using System.Net;
 using Teste.Domain.Validation;
 
 namespace Teste.API.Controllers.Middlewares;
-
+//Middleware personalizado que captura excecoes personalizadas e retorna ao usuario
 public class ExceptionMiddleware
 {
     private readonly RequestDelegate _next;

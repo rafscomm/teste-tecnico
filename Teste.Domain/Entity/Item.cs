@@ -10,7 +10,8 @@ public sealed class Item
     public decimal ValorUnitario { get; private set; }
 
     public Item(string descricao, decimal quantidade, decimal valorUnitario)
-    {
+    {   
+        //Validacao de dominio, sets privados, para que sempre seja validado ao criar
        ValidateDomain(descricao, quantidade, valorUnitario);
     }
     

@@ -3,6 +3,7 @@ using Teste.Domain.Entity;
 
 namespace Teste.Application.DTOs;
 
+// DTO de orçamento
 public class OrcamentoDto
 {   
     
